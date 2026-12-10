@@ -11,7 +11,7 @@
 
 Former Army infantryman turned software engineer. Girl dad. Homelabber.
 
-I like to write `code`. I like to work on `infrastructure`. I daily drive `linux`. I run `kubernetes` clusters from my garage on Talos.
+I like to write `code`. I like to work on `infrastructure`. I daily drive `linux`. I run `kubernetes` from my laundry room.
 
 Lately I've been deep in AI agents for engineering: building skills that make coding agents work the way I do, and open-sourcing them.
 
